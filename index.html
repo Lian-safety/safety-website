@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IA - Safety Protocols in Workplace</title>
+
+<style>
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0faff;
+    color: #16344a;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: #063b65;
+    color: whitesmoke;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo svg {
+    width: 48px;
+    height: 48px;
+}
+
+.logo h2 {
+    font-size: 19px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: whitesmoke;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #75d8ff;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 530px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0B2C4A;
+    color: whitesmoke;
+}
+
+.hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    color: #f2f6f9;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #e0eaf2;
+}
+
+.hero a {
+    display: inline-block;
+    background: whitesmoke;
+    color: #064c78;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero a:hover {
+    background: #9ce6ff;
+}
+
+/* GENERAL SECTION */
+section {
+    padding: 75px 8%;
+    scroll-margin-top: 20px;
+}
+
+.section-title {
+    text-align: center;
+    color: #07527d;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    color: #526b7c;
+}
+
+/* ABOUT SECTION */
+.about {
+    background: whitesmoke;
+}
+
+.about-box {
+    background: #e4f6ff;
+    border-left: 6px solid #0788bd;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* ROOT CAUSE SECTION */
+.causes {
+    background: #eaf7fc;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: whitesmoke;
+    padding: 28px;
+    border-radius: 15px;
+    border-bottom: 5px solid #0778ed;
+    box-shadow: 0 5px 18px rgba(0, 58, 90, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translate(-5px);
+}
+
+.card h3 {
+    color: #07618d;
+    margin-bottom: 10px;
+    font-size: 19px;
+}
+
+.card p {
+    color: #536b7b;
+}
+
+/* SOLUTIONS */
+.solutions {
+    background: whitesmoke;
+}
+
+.solution-card {
+    border-left: 5px solid #0788bd;
+}
+
+/* EXPECTED RESULT */
+.expected {
+    background: linear-gradient(135deg, #06436b, #087fae);
+    color: whitesmoke;
+    text-align: center;
+}
+
+.expected h2 {
+    color: whitesmoke;
+}
+
+.expected p {
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+}
+
+.reference-box {
+    max-width: 900px;
+    margin: auto;
+    background: whitesmoke;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.reference-box h3 {
+    margin-bottom: 15px;
+}
+
+.reference-box p {
+    margin-bottom: 15px;
+}
+
+.reference-box ol {
+    padding-left: 25px;
+}
+
+/* FOOTER */
+footer {
+    background: #042d4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        padding: 75px 6%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER AND LOGO -->
+<header>
+    <div class="logo">
+        <!-- BLUE SHIELD WITH WHITE CROSS -->
+        <svg viewBox="0 0 100 110" xmlns="http://www.w3.org/2000/svg">
+            <path d="m50 5 L90 20 V52 C90 78 72 96 50 106 C28 96 10 78 10 52 V20 z" fill="#168dcc" stroke="whitesmoke" stroke-width="4"/>
+            <rect x="42" y="27" width="16" height="49" rx="3" fill="whitesmoke"/>
+            <rect x="25" y="43" width="50" height="16" rx="3" fill="whitesmoke"/>
+        </svg>
+        <h2>IA - Safety Protocols in Workplace</h2>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Problem</a>
+        <a href="#causes">Root cause</a>
+        <a href="#solutions">Proposed Solutions</a>
+        <a href="#research">Research and References</a>
+    </nav>
+</header>
+
+<!-- 1. HOMEPAGE -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>IA - Safety Protocols in Workplace</h1>
+        <p>
+            Welcome to our website!
+            Our goal is to spread awareness
+            and knowledge about safety
+            protocols done in the workplace.
+        </p>
+        <a href="#about" class="hero-btn">Explore our Website</a>
+    </div>
+</section>
+
+<!-- 2. ABOUT THE PROBLEM -->
+<section class="about" id="about">
+    <h2 class="section-title">Our Problem</h2>
+    <p class="section-description">
+        Understanding the importance of safety rules in workplace.
+    </p>
+
+    <div class="about-box">
+        <p>
+            Some employees/workers doesn't follow the safety protocols needed in the workplace, that may lead to accidents or injuries. Knowing the safety rules in workplace is important because it helps employees/workers to prevent accidents or injuries.
+        </p>
+    </div>
+</section>
+
+<!-- 3. ROOT CAUSE ANALYSIS -->
+<section class="causes" id="causes">
+    <h2 class="section-title">Root Cause Analysis</h2>
+    <p class="section-description">
+        The main reason why some employees do not follow the safety protocols needed in the workplace because of their lack of awareness and discipline regarding safety rules.
+    </p>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>01. 😱 Lack of Safety Awareness</h3>
+            <p>
+                Some employees are not fully aware of the importance of following the safety protocols in workplace.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>02. 🥺 Carelessness and Negligence</h3>
+            <p>
+                Some employees ignore safety rules because they are confident that accidents will not happen to them.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>03. 👎 Poor Supervision</h3>
+            <p>
+                Supervisors do not always monitor employees to ensure that safety rules are being followed.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>04. ⚠️ Ignoring Safety Warnings</h3>
+            <p>
+                Some workers do not pay attention to warnings signs and reminders in the workplace.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- PROPOSED SOLUTIONS -->
+<section class="solutions" id="solutions">
+    <h2 class="section-title">Proposed Solutions</h2>
+
+    <p class="section-description">
+        Here are the proposed solutions to improve workplace safety and prevent accidents or injuries.
+    </p>
+
+    <div class="card-container">
+        <div class="card solution-card">
+            <h3>01. 🦺 Conduct Safety Awareness Training</h3>
+            <p>
+                Provide regular safety seminars to educate the employees about the importance of following the safety protocols in workplace also to prevent accidents.
+            </p>
+        </div>
+
+        <div class="card solution-card">
+            <h3>02. ✅ Promote Employee Responsibility and Discipline</h3>
+            <p>
+                Encourage employees to take safety rules seriously and always follow the proper procedures to avoid accidents or injuries.
+            </p>
+        </div>
+
+        <div class="card solution-card">
+            <h3>03. 📹 Conduct Regular Safety Monitoring</h3>
+            <p>
+                Assign safety supervisors to check employees activities and ensure that safety rules are always followed.
+            </p>
+        </div>
+
+        <div class="card solution-card">
+            <h3>04. 👍 Improve Workplace Warning Signs</h3>
+            <p>
+                Provide clear and easy to understand warning signs in dangerous areas to remind employees of possible dangers and to help prevent further increases in workplace accidents and injuries.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- EXPECTED RESULT -->
+<section class="expected">
+    <h2 class="section-title">Expected Result</h2>
+    <p>
+        These solutions will help employees/workers improve their awareness and responsibility regarding workplace safety protocols. They also help reduce accidents and injuries in the workplace.
+    </p>
+</section>
+
+<!-- 4. RESEARCH AND REFERENCES -->
+<section class="references" id="research">
+    <h2 class="section-title">Research and References</h2>
+    <p class="section-description">
+        Supporting information and References about safety rules in workplace.
+    </p>
+
+    <div class="reference-box">
+        <h3>Research Information</h3>
+        <p>
+            The State shall protect every worker against injury, sickness or death through safe and healthful working conditions thereby assuring the conservation of valuable manpower resources and prevention of loss or damage to lives and properties consistent with national development goals, and with the State's commitment to the total development of every worker as a complete human being.
+        </p>
+
+        <hr style="margin: 20px 0;">
+
+        <h3>References</h3>
+        <ol>
+            <li>
+                <a href="https://www.officialgazette.gov.ph/2018/08/17/republic-act-no-11058" target="_blank" rel="noooper">
+                  Department of Labor and Employment (DOLE). (2018). Republic Act No. 11058 - Occupational Safety and Health Standards.
+                </a>
+            </li>
+            <li>
+               
+                <a href="https://www.osha.gov/safetymanagement" target="_blank" rel="noooper">
+                Occupational Safety and Health Administration (OSHA). Recommended Practices for Safety and Health Programs.
+                </a>  
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>IA - Safety Protocols in Workplace</p>
+    <p>Your Safety is Our Priority!</p>
+</footer>
+
+</body>
+</html>
